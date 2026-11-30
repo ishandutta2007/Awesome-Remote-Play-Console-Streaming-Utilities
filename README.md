@@ -131,6 +131,10 @@ Open source is the undisputed engine of self-hosted game streaming. Below are th
   [![Stars](https://img.shields.io/github/stars/slaughterhousesoftware/shimmer?style=social&color=white)](https://github.com/slaughterhousesoftware/shimmer/stargazers)  
   *Native macOS dual client.* Stream games from your PC (Sunshine) or PlayStation 5 (chiaki-ng protocol) on Apple Silicon Macs with Picture-in-Picture windowing and full DualSense haptics.
 
+- **[Distalink](https://github.com/DJJunova/Distalink)**  
+  [![Stars](https://img.shields.io/github/stars/DJJunova/Distalink?style=social&color=white)](https://github.com/DJJunova/Distalink/stargazers)  
+  *Windows PS5 and PS4 Remote Play client built on chiaki-ng's protocol library.* Decodes the stream on the GPU and upscales it to 4K with RTX Video Super Resolution or an experimental DLSS mode, with optional frame generation (x2 to x6), HDR10 output and DualSense support.
+
 ---
 
 ### ⚡ Low-Latency KVM & Virtualization Display Tools
