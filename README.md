@@ -131,6 +131,10 @@ Open source is the undisputed engine of self-hosted game streaming. Below are th
   [![Stars](https://img.shields.io/github/stars/slaughterhousesoftware/shimmer?style=social&color=white)](https://github.com/slaughterhousesoftware/shimmer/stargazers)  
   *Native macOS dual client.* Stream games from your PC (Sunshine) or PlayStation 5 (chiaki-ng protocol) on Apple Silicon Macs with Picture-in-Picture windowing and full DualSense haptics.
 
+- **[Chiaki for Samsung TV](https://github.com/wrongsounds/chiaki-for-samsung-tv)**  
+  [![Stars](https://img.shields.io/github/stars/wrongsounds/chiaki-for-samsung-tv?style=social&color=white)](https://github.com/wrongsounds/chiaki-for-samsung-tv/stargazers)  
+  *Unofficial PS4 and PS5 Remote Play client for Samsung Smart TVs (Tizen, 2016 and newer).* Based on chiaki-ng, with a TV interface made for the remote or a gamepad, DualSense support, six languages, and an installer through Apps2Samsung. Free and open source (AGPL-3.0).
+
 ---
 
 ### ⚡ Low-Latency KVM & Virtualization Display Tools
